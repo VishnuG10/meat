@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+android:orientation="vertical"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="1023dp"
+        android:layout_above="@+id/linearLayout"
+        android:layout_marginBottom="2dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="164dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp">
+
+                <ImageView
+                    android:id="@+id/itemimg"
+                    android:layout_width="match_parent"
+                    android:layout_height="164dp"
+                    android:layout_gravity="center" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtcat"
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="172dp"
+                android:layout_marginEnd="0dp"
+                android:gravity="center"
+                android:text="Category"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtdes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="309dp"
+                android:layout_marginEnd="18dp"
+                android:layout_marginBottom="0dp"
+                android:gravity="fill"
+                android:text="Description"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/weight"
+                android:layout_width="425dp"
+                android:layout_height="38dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="270dp"
+                android:layout_marginEnd="18dp"
+                android:layout_marginBottom="0dp"
+                android:text="Weight"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/weight2"
+                android:layout_width="414dp"
+                android:layout_height="38dp"
+                android:layout_below="@+id/txtdes"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="36dp"
+                android:layout_marginEnd="-14dp"
+                android:layout_marginBottom="0dp"
+                android:text="Rate the product"
+                android:textSize="17sp" />
+
+            <TextView
+                android:id="@+id/cost"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="238dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="0dp"
+                android:text="Cost"
+                android:textSize="17sp" />
+
+            <RatingBar
+                android:id="@+id/ratingBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/weight2"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="5dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/rate"
+                android:layout_width="176dp"
+                android:layout_height="60dp"
+                android:layout_below="@+id/ratingBar"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="10dp"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginBottom="10dp"
+                android:text="submit"
+                app:layout_constraintVertical_bias="0.615" />
+        </RelativeLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginEnd="0dp"
+        android:layout_marginBottom="51dp">
+
+        <TextView
+            android:layout_width="90dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="30dp"
+            android:layout_marginRight="10dp"
+            android:text="Choose Units"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/minus_button"
+            android:layout_width="58dp"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:textSize="20dp" />
+
+        <TextView
+            android:id="@+id/quantity_text"
+            android:layout_width="75dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:gravity="center"
+            android:text="0" />
+
+        <Button
+            android:id="@+id/plus_button"
+            android:layout_width="58dp"
+            android:layout_height="match_parent"
+            android:text="+"
+            android:textSize="20dp" />
+
+        <TextView
+            android:id="@+id/amt"
+            android:layout_width="85dp"
+            android:layout_height="26dp"
+            android:layout_marginLeft="4dp"
+            android:layout_weight="1"
+            android:text="" />
+    </LinearLayout>
+<Button
+    android:id="@+id/btn_add"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="140dp"
+    android:layout_marginBottom="-7dp"
+    android:text="Add to cart"
+    android:layout_alignParentBottom="true"
+    android:layout_marginStart="0dp"
+    android:layout_marginEnd="0dp"
+    android:layout_alignParentStart="true"
+    android:layout_alignParentEnd="true"/>
+</RelativeLayout>
+
