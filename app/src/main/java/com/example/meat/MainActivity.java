@@ -198,23 +198,6 @@ public class MainActivity extends AppCompatActivity {
                         if (querySnapshot != null && querySnapshot.size() > 0) {
                             // Dynamically add ImageViews to the layout based on the number of products
                             this.list=new ArrayList<>();
-//                            for (DocumentSnapshot document : querySnapshot) {
-//                                String imageUrl = document.getString("imageUrl"), name=document.getString("name");
-//                                this.a = new searchuser(name, imageUrl);
-//                                this.list.add(this.a);
-//                                Bitmap bitmap = decodeBase64ToBitmap(imageUrl);
-//                                getImageViewForProduct(name).setImageBitmap(bitmap);
-//                                this.getImageViewForProduct(name).setOnClickListener(new View.OnClickListener() { // from class: com.example.meat.MainActivity.18
-//                                    @Override // android.view.View.OnClickListener
-//                                    public void onClick(View v) {
-//                                        Intent i = new Intent(MainActivity.this.getApplicationContext(), (Class<?>) ChickenOrder.class);
-//                                        i.putExtra("category", name);
-//                                        i.putExtra("image", bitmap);
-//                                        MainActivity.this.startActivity(i);
-//                                        MainActivity.this.finish();
-//                                    }
-//                                });
-//                            }
                             for (DocumentSnapshot document : querySnapshot) {
                                 String imageUrl = document.getString("imageUrl"), name=document.getString("name");
                                 this.a = new searchuser(name, imageUrl);
